@@ -6,7 +6,7 @@ A lightweight Computer Vision project built using Python, OpenCV, and MediaPipe 
 
 This project detects human hands through a webcam and tracks their movements in real time. It uses MediaPipe for hand landmark detection and OpenCV for image processing.
 
-The system can identify hand landmarks and count fingers based on their positions.
+The system identifies hand landmarks and counts fingers based on their positions.
 
 ## ✨ Features
 
@@ -45,7 +45,7 @@ Real_Time_Hand_Gesture_Tracking/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Raghuraj2004/Real_Time_Hand_Gesture_Tracking.git
 ```
 
 ### 2. Open project folder
@@ -102,7 +102,7 @@ Make sure your webcam is connected and accessible.
 
 **Raghu Raj Pratap Singh**
 
-GitHub: https://github.com/Raghuraj2004
+GitHub: [Raghuraj2004](https://github.com/Raghuraj2004)
 
 ---
 
